@@ -1,0 +1,6 @@
+# Files the trader-* skills write: portfolio, orders, broker log, config with an email.
+# This repository is public, so they must stay out of it.
+/trader/
+
+__pycache__/
+*.pyc
